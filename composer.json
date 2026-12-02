@@ -12,8 +12,9 @@
         "ios",
         "php"
     ],
-    "homepage": "https://github.com/push-in/pam-native-charts",
+    "homepage": "https://pamphp.com/native/plugin-catalog/",
     "support": {
+        "docs": "https://pamphp.com/native/plugin-catalog/",
         "issues": "https://github.com/push-in/pam-native-charts/issues",
         "source": "https://github.com/push-in/pam-native-charts"
     },

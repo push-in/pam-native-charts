@@ -13,7 +13,7 @@ Line, area, bar, donut, sparkline and progress ring, drawn as bounded display li
 [![CI](https://img.shields.io/github/actions/workflow/status/push-in/pam-native-charts/ci.yml?branch=main&label=ci)](https://github.com/push-in/pam-native-charts/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/push-in/pam-native-charts?color=1f6feb)](LICENSE)
 
-[Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Charts guide](docs/charts.md) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-charts/issues)
+[Documentation](https://pamphp.com/native/plugin-catalog/) · [Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Charts guide](docs/charts.md) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-charts/issues)
 
 </div>
 
@@ -32,7 +32,7 @@ New to PAM? Install the CLI and create a project first:
 ```sh
 curl --proto '=https' --proto-redir '=https' --tlsv1.2 \
     --connect-timeout 15 --max-time 60 --max-filesize 1048576 -fsSL \
-    https://github.com/push-in/pam/releases/latest/download/install.sh | sh
+    https://pamphp.com/install | sh
 pam init my-app --template native
 cd my-app
 ```
@@ -110,10 +110,10 @@ Security vulnerabilities should be reported through the repository security poli
 - [Charts guide](docs/charts.md): themes, every chart type, template tags, composition and the API table
 - [examples/WeeklyMovement.pam](examples/WeeklyMovement.pam): a finance card with a grouped bar chart (tap highlight), a sparkline and a donut, written as a `.pam` component
 - [examples/builder.php](examples/builder.php): the same charts from PHP builders, with a theme, a value formatter and a progress ring
-- [Plugin and native capability model](https://push-in.github.io/pam-docs/native/plugins/)
+- [Plugin and native capability model](https://pamphp.com/native/plugins/)
 - [Contributing](docs/contributing.md)
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
-- [PAM introduction](https://push-in.github.io/pam-docs/introduction/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
+- [PAM introduction](https://pamphp.com/introduction/)
 - [Changelog](CHANGELOG.md)
 - [Report an issue](https://github.com/push-in/pam-native-charts/issues)
 
@@ -131,6 +131,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-charts/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-charts/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache License 2.0</a> · Made in Brazil by Pushin</sub></p>
